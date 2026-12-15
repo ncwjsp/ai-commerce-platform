@@ -1,0 +1,15 @@
+@baseUrl = http://localhost:5080
+
+### Health Check
+GET {{baseUrl}}/api/health
+Accept: application/json
+
+### OpenAPI Documentation
+GET {{baseUrl}}/openapi/v1.json
+Accept: application/json
+
+### Test 404
+GET {{baseUrl}}/api/unknown
+
+### Test 405
+POST {{baseUrl}}/api/health
