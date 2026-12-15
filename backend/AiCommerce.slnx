@@ -1,5 +1,9 @@
 <Solution>
+  <Folder Name="/labs/">
+    <Project Path="labs/AiCommerce.DomainLab/AiCommerce.DomainLab.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/AiCommerce.Api/AiCommerce.Api.csproj" />
+    <Project Path="src/AiCommerce.Domain/AiCommerce.Domain.csproj" />
   </Folder>
 </Solution>
